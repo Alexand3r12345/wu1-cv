@@ -2,8 +2,8 @@ body {
 
     font-family: Arial, sans-serif;
     margin: 0;
-    padding: 0;
-    background-color: rgb(162, 239, 239);
+    display: flex; 
+    background-color: rgb(187, 246, 246);
    
 
 }
@@ -14,11 +14,9 @@ img {
 }
 
 main {
-    margin-left: 290px;
+    flex: 1;
     padding: 20px;
-    width: 500px;
-    min-width: 100px;
-    background-color: rgb(129, 222, 235);
+    background-color: rgb(135, 236, 249);
  
     
 
@@ -36,11 +34,8 @@ h3 {
 
 .sidebar {
     width: 250px;
-    background-color: lightseagreen;
-    padding: 20px;
-    height: 1000px;     
-    position: fixed;    
-    top: 0;
+    background-color: rgb(75, 226, 219);
+    padding: 20px;   
     border-right: 1px solid #ccc;
 
     
